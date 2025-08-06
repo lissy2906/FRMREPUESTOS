@@ -27,4 +27,4 @@
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/Yeyeiii30/FERMREPUESTOS.git
+   git clone https://github.com/lissy2906/FRMREPUESTOS.git
